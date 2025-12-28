@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>File Toolkit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📁 File Toolkit</h1>
+
+<div class="card">
+    <h3>Extract PDF</h3>
+    <form id="extractForm">
+        <input type="file" name="pdf" required>
+        <input type="number" name="start" placeholder="Start">
+        <input type="number" name="end" placeholder="End">
+        <input type="text" name="name" placeholder="Output name">
+        <button>Extract</button>
+    </form>
+</div>
+
+<div class="card">
+    <h3>Merge PDFs</h3>
+    <form id="mergeForm">
+        <input type="file" name="pdfs" multiple>
+        <input type="text" name="name" placeholder="Merged name">
+        <button>Merge</button>
+    </form>
+</div>
+
+<div class="card">
+    <h3>Convert Files</h3>
+    <form id="convertForm">
+        <input type="file" name="file" multiple required>
+
+        <select name="type">
+            <option value="pdf_to_img">PDF → Images</option>
+            <option value="docx_to_pdf">DOCX → PDF</option>
+            <option value="xlsx_to_pdf">XLSX → PDF</option>
+            <option value="img_to_pdf">Image(s) → PDF</option>
+        </select>
+
+        <button>Convert</button>
+    </form>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
